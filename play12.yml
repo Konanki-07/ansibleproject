@@ -1,0 +1,17 @@
+---
+- name: Demonstrate lineinfile module
+  hosts: localhost
+  become: true
+  remote_user: ansible
+  become_user: root
+  vars:
+    class: Ansible
+    subject: Devops course
+    city: banglore
+  tasks:
+   - name: 
+     ansible.builtin.debug:
+      #msg: "I Learn {{ class }}"
+      #msg: {{class}} #this wont works
+      msg: "{{class}},{{subject}},{{city}}"
+...

@@ -1,0 +1,20 @@
+---
+- name: Demonstrate lineinfile module
+  hosts: localhost
+  become: true
+  remote_user: ansible
+  become_user: root
+  tasks:
+   - name: Take a edit /home/ansible/names.txt file and insert a line before narendra
+     ansible.builtin.lineinfile:
+      path: /home/ansible/names.txt
+      insertbefore: ^narendra
+      line: "Rahul"
+      backup: yes
+   - name: Take a edit /home/ansible/names.txt file and insert a line after santosh
+     ansible.builtin.lineinfile:
+      path: /home/ansible/names.txt
+      insertafter: ^santosh
+      line: "Rahul07"
+      backup: yes
+...

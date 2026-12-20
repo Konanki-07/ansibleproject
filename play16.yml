@@ -1,0 +1,18 @@
+--- 
+- name: Demonstrate Variables in Ansible
+  hosts: localhost
+  vars:
+    employee:
+     name: Rahul
+     age: 23
+     location: Banglore
+     stusy: Devops
+  tasks:
+    - name: prints employee details
+      ansible.builtin.debug:
+        msg: 
+          - "Name: {{employee.name}}"
+          - "Age: {{employee.age}}"
+          - "Location: {{employee.location}}"
+          - "Study: {{employee.stusy}}"
+...

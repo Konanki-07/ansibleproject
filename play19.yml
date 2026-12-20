@@ -1,0 +1,19 @@
+---
+- name: Demonstrate Task variable
+  hosts: localhost 
+  gather_facts: false 
+  vars: 
+    pkg: nfs-utils 
+  tasks: 
+   - name: Task1 # scope is at task level. task level overrides play level variable 
+     vars: 
+      pkg: nginx
+     ansible.builtin.debug: 
+      msg: 
+       - "Package is: {{pkg}}"  
+       - "The {{pkg}} Package is installed"
+   - name: Task 2 
+     ansible.builtin.debug:
+      msg: 
+       - "Package is: {{pkg}}" # play level variable is in effect    
+...

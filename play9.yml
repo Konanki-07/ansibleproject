@@ -1,0 +1,13 @@
+---
+- name: Demonstrate lineinfile module
+  hosts: localhost
+  become: true
+  remote_user: ansible
+  become_user: root
+  tasks:
+    - name: Create a file with some content using lifeline module
+      ansible.builtin.lineinfile:
+        path: /home/ansible/lineinfile.txt
+        line: "I am Rahul."
+        create: true
+...

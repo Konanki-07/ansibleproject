@@ -1,0 +1,11 @@
+---
+- name: Demonstrate Variables in Ansible
+  hosts: localhost
+  vars_files: 
+    - vars/info.yml
+  tasks:
+    - name: prints vars
+      ansible.builtin.debug:
+       msg: 
+        - "I am Learning {{state}} in {{course}}"
+...
