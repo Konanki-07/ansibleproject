@@ -1,0 +1,23 @@
+---
+- name: Demonstrate git module
+  hosts: localhost
+  become: true
+  
+  tasks:
+   - name: Clone a public git repository
+     package:
+      name: git
+      state: present
+ 
+   - name: Create destination directory if not exists
+     file:
+      path: /opt/ansible-example
+      state: directory
+
+   - name: Clone repository
+     git:
+      repo: https://github.com/Konanki-07/ansibleproject.git
+      dest: /opt/ansible-example
+      version: main #branch, tag, or commit to check out.
+#      update: true # use this for pull
+
