@@ -1,6 +1,6 @@
 ---
 - name: My Playbook
-  hosts: localhost
+  hosts: all 
   become: true
   gather_facts: false
   become_method: sudo 
@@ -8,7 +8,7 @@
   tasks:
     - name: Create user
       ansible.builtin.user:
-        name: devops
+        name: rahul-devops 
         password: $6$abcdew$NF2ANr68PShabTpjLFKd7pI4WhLyEzkfZ1OXAjk/f7WGANJv0cnZITW3dwEkVprsaDePHEIfrGGNMmR80f7iy1
         comment: "This is a service account for devops"
         state: present
