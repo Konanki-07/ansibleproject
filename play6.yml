@@ -1,34 +1,35 @@
 ---
 - name: create lvm and mount filesystem
-  hosts: [muni, abhi]
+  hosts: all 
   become: true
   gather_facts: false
 
   tasks:
-    - name: create physical volume
+    - name: create physical volume if not exists
       community.general.lvm_pv:
         device: /dev/sdb
-        force: yes
         state: present
 
-    - name: create volume group
+    - name: create volume group if not exists
       community.general.lvg:
         vg: ansivg
         pvs:
           - /dev/sdb
         pesize: 32
+        state: present
 
-    - name: create logical volume
+    - name: create logical volume if not exists
       community.general.lvol:
         vg: ansivg
         lv: ansilv
         size: 512m
         state: present
 
-    - name: create filesystem
+    - name: create filesystem if not exists
       community.general.filesystem:
         fstype: xfs
         dev: /dev/ansivg/ansilv
+        state: present
 
     - name: create mount point
       ansible.builtin.file:
