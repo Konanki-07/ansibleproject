@@ -4,11 +4,7 @@
   become: true
   gather_facts: false
   tasks:
-    - name: create physical volume
-      community.general.lvm_pv:
-        device:  /dev/sdb
-        force: yes
-        state: present
+   
     - name: create volume group
       community.general.lvg:
         vg: ansivg
