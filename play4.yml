@@ -1,4 +1,3 @@
-```yaml
 ---
 - name: Copy HTML file to friends server
   hosts: all
