@@ -1,6 +1,6 @@
 ---
 - name: Demonstrate lineinfile module
-  hosts: localhost
+  hosts: all
   become: true
   remote_user: ansible
   become_user: root
