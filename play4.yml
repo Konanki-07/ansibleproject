@@ -16,6 +16,7 @@
       ansible.builtin.copy:
         src: /home/ansible/index.html
         dest: /var/www/html/index.html
+        remote_src: true
         owner: root
         group: root
         mode: '0644'
