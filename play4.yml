@@ -1,6 +1,6 @@
 ---
 - name: Install packages on remote server
-  hosts: localhost
+  hosts: all
   become: true
   gather_facts: false
   tasks:
