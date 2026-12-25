@@ -1,6 +1,6 @@
 ---
 - name: Install packages on remote server
-  hosts: localhost
+  hosts: all 
   become: true
   gather_facts: false
   tasks:
@@ -12,7 +12,7 @@
         state: latest
     - name: copy index.html file to remote server
       ansible.builtin.copy:
-        src: /home/ansible/index.html
+        src: index.html
         dest: /var/www/html/index.html
         owner: root
         group: root
