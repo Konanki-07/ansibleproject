@@ -11,7 +11,7 @@
   tasks:
    - name: 
      ansible.builtin.debug:
-      #msg: "I Learn {{ class }}"
-      #msg: {{class}} #this wont works
-      msg: "{{class}},{{subject}},{{city}}"
+      #msg: "I Learn {{ course }}"
+      #msg: {{course}} #this wont works
+      msg: "{{course}},{{subject}},{{city}}"
 ...
