@@ -6,7 +6,7 @@
   tasks:
     - name: Copy index.html to web server
       ansible.builtin.copy:
-        src: /home/ansible/index.html
+        src: /home/ansible/ansibleproject/index.html
         dest: /var/www/html/index.html
         owner: apache
         group: apache
