@@ -5,7 +5,7 @@
   remote_user: ansible
   become_user: root
   vars:
-    clas: Ansible
+    course: Ansible
     subject: Devops course
     city: banglore
   tasks:
