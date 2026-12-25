@@ -1,0 +1,12 @@
+---
+- name: Deploy roles
+  hosts: all
+  become: true
+ 
+
+  roles:
+   - nginx
+   - service
+   - lvm_management
+   - softwaremanagement 
+   - user
