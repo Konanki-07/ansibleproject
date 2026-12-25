@@ -8,6 +8,7 @@
       ansible.builtin.copy:
         src: /home/ansible/ansibleproject/index.html
         dest: /var/www/html/index.html
+        remote_src: yes
         owner: apache
         group: apache
         mode: '0644'
