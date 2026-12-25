@@ -1,0 +1,19 @@
+[dev]
+muni 
+sri  uname=Jonnawada
+
+[prod]
+san
+tharun
+
+[test]
+centos
+ubuntu
+
+[qa]
+sri
+san
+
+yuva
+narendra
+abhi
