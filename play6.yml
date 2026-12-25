@@ -1,6 +1,6 @@
 ---
 - name: create lvm and mount filesystem
-  hosts: localhost
+  hosts: [muni, abhi]
   become: true
   gather_facts: false
   tasks:
