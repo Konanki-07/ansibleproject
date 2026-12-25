@@ -6,7 +6,7 @@
 
   roles:
    - nginx
-   - service
-   - lvm_management
-   - softwaremanagement 
-   - user
+   #- service
+  # - lvm_management
+ #  - softwaremanagement 
+#   - user
