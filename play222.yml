@@ -7,7 +7,7 @@
   tasks:
    - name: configure httpd
      ansible.builtin.copy:
-      src: "{{html}}" 
+      src: "{{ html }}"
       dest: /var/www/html/index.html
       
 ... 
