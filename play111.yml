@@ -1,0 +1,11 @@
+---
+- name: Play to install httpd
+  hosts: all
+  become: true
+
+  tasks:
+   - name: Install httpd
+     ansible.builtin.dnf:
+      name: httpd
+      state: present
+...

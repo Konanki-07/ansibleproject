@@ -1,0 +1,12 @@
+---
+- name: start httpd
+  hosts: all
+  become: true
+  
+  tasks: 
+   - name: start httpd service
+     ansible.builtin.systemd_service:
+      name: httpd
+      state: started
+      
+...

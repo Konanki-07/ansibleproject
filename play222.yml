@@ -1,0 +1,13 @@
+---
+- name: Configure http file
+  hosts: all
+  become: true
+  remote_user: ansible
+
+  tasks:
+   - name: configure httpd
+     ansible.builtin.copy:
+      src: index.html
+      dest: /var/www/html/index.html
+      
+... 

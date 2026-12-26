@@ -1,37 +1,43 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Rahul - Ansible Web Execution</title>
+    <title>Rahul - AWX Workflow Execution</title>
 </head>
 
 <body>
 
-    <h1>Welcome to Rahul's Ansible Web Execution</h1>
+    <h1>Welcome to Rahul's AWX Workflow Execution</h1>
 
-    <h2>Ansible Automation Panel</h2>
+    <h2>Ansible Automation Workflow Panel</h2>
 
-    <label>Select Playbook:</label>
+    <label>Select Workflow:</label>
     <select>
-        <option>play1.yml</option>
-        <option>play2.yml</option>
-        <option>install_httpd.yml</option>
+        <option>Rahul_Website_Workflow</option>
     </select>
 
     <br><br>
 
-    <label>Enter Target Host:</label>
+    <label>Workflow Execution Order:</label>
+    <ol>
+        <li>RahulTemp - Install HTTPD</li>
+        <li>Rahul2Temp - Copy HTML File</li>
+        <li>RahulTemp3 - Start HTTPD</li>
+    </ol>
+
+    <br>
+
+    <label>Target Host:</label>
     <input type="text" placeholder="Example: all">
 
     <br><br>
 
-    <button>Execute Playbook</button>
+    <button>Execute Workflow</button>
 
-    <h3>Execution Output</h3>
+    <h3>Workflow Execution Output</h3>
 
-    <textarea rows="8" cols="50" placeholder="Ansible output appears here..."></textarea>
+    <textarea rows="8" cols="50" placeholder="Workflow execution output appears here..."></textarea>
 
     <h4>Designed by Rahul ❤️</h4>
 
 </body>
 </html>
-
