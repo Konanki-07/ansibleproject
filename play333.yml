@@ -6,7 +6,7 @@
   tasks: 
    - name: start httpd service
      ansible.builtin.systemd_service:
-      name: httpd
-      state: started
+      name: "{{package}}" 
+      state: "{{service_state}}"
       
 ...
