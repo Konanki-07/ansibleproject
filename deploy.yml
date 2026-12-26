@@ -5,8 +5,8 @@
  
 
   roles:
-   - nginx
+   #- nginx
    #- service
   # - lvm_management
  #  - softwaremanagement 
-#   - user
+    - user
